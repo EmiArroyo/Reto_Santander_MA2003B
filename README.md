@@ -67,7 +67,7 @@ Fuentes externas: incidencia delictiva del fuero común del SESNSP (2020–2025)
 - Elisa Jiménez Calderón
 - Daniela Grajales Anguiano
 - Jesús Emilio Arroyo Camarena
-- Patricio Hernández Campozano
+- Patricio Hernández Campuzano
 - Sheyla Tamara Llumiquinga Vega
 - Fátima Sofía Sacoto Idrovo
 
