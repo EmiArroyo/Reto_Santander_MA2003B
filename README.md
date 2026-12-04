@@ -38,13 +38,6 @@ pip install numpy pandas matplotlib seaborn scipy scikit-learn openpyxl jupyter
 
 **En local:**
 
-```bash
-git clone https://github.com/EmiArroyo/Reto_Santander_MA2003B.git
-cd Reto_Santander_MA2003B
-# coloca aquí los archivos de datos
-jupyter notebook Analisis_Santander_PCA_Clustering_Riesgo_operacional_2020_2025.ipynb
-```
-
 K-Means usa `n_init = 20` y `random_state = 0`, así que los resultados son reproducibles.
 
 **Salida:** `Resultados_Financieros_PC2_Santander_2020_2025.xlsx`, con las hojas `Resumen_Subrubros_PC2`, `Resumen_Por_Cluster`, `Estados_PC2_vs_Costos` y `Evolucion_Anual_2020_2025`.
